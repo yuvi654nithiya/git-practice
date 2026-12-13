@@ -1,3 +1,5 @@
 hello
 practising git
 practising merge command
+practising to take patch file
+line from a patch
