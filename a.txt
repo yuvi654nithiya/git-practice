@@ -8,3 +8,4 @@ practising format-patch method to understand
 
 patch practising
 push-practising
+understanding git logs
